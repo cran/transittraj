@@ -1,3 +1,12 @@
+# transittraj 1.1.1
+
+# transittarj 1.1.1
+
+*Release: 11/1/2026*
+
+* Refactoring of monotonic position enforcement (via `make_monotonic()`) for
+performance enhancement (~10x faster). No changes to inputs or outputs.
+
 # transittraj 1.1.0
 
 *Release: 9/2/2026*
