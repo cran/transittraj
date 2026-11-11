@@ -1,7 +1,7 @@
 Package: transittraj
 Title: Reconstruct and Visualize Transit Vehicle Trajectories
-Version: 1.1.1
-Date: 2026-11-01
+Version: 1.2.0
+Date: 2026-11-11
 Authors@R: c(
     person("Benjamin", "O'Brien",
         email = "obrienbenjaminj@gmail.com",
@@ -33,9 +33,9 @@ Config/Needs/website: rmarkdown, vembedr
 Config/testthat/edition: 3
 Language: en-US
 NeedsCompilation: no
-Packaged: 2026-11-01 20:34:48 UTC; obrie
+Packaged: 2026-11-11 23:10:42 UTC; obrie
 Author: Benjamin O'Brien [aut, cre, cph],
   Lewis Lehe [aut]
 Maintainer: Benjamin O'Brien <obrienbenjaminj@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-01 21:00:02 UTC
+Date/Publication: 2026-11-11 23:30:02 UTC
